@@ -1,144 +1,160 @@
 [[GTPSA]]
 arch = "aarch64"
-git-tree-sha1 = "0f96c871f6ed63ec8037ffd6ca4451f80d938e27"
+git-tree-sha1 = "fc19076b621af955bb13c97407608419f0102fdf"
 os = "macos"
 
     [[GTPSA.download]]
-    sha256 = "d2ecd01d738dd6a8f35e5baa42509a10fe70075fb53cb175ed068b77c55523bb"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.aarch64-apple-darwin.tar.gz"
+    sha256 = "9e450537b5fc40b73401c8d2a0321bf353386815239d136282de2dd64d86419d"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.aarch64-apple-darwin.tar.gz"
 [[GTPSA]]
 arch = "aarch64"
-git-tree-sha1 = "f9ca0d5377f23ced43d203f67306031bce8e7405"
+git-tree-sha1 = "ed5b67301fdfa3e101d9aa40089bff1c63c3ead0"
 libc = "glibc"
 os = "linux"
 
     [[GTPSA.download]]
-    sha256 = "c862e4c4cd03f25fc31d8654968dbe049b81d95fbec424cfa3fe462c6f3478c5"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "85b28f0447d822db446cd325e10698c621fe0e4ffe06b66d0568e8c0fc6ac0f2"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.aarch64-linux-gnu.tar.gz"
 [[GTPSA]]
 arch = "aarch64"
-git-tree-sha1 = "da6954e27022d8a764a0700ab953859ae22864eb"
+git-tree-sha1 = "88a8663e213f616342302732b234786334f9a32d"
 libc = "musl"
 os = "linux"
 
     [[GTPSA.download]]
-    sha256 = "c900879ef9bed289f3eac381bdc629f7e8a6ad00e1811d17501b621fc50dab0e"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.aarch64-linux-musl.tar.gz"
+    sha256 = "7a1e330b9339cdfb5e960fdeb873c6d8c944f1e3fcb5f254f87b95516db15b56"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.aarch64-linux-musl.tar.gz"
+[[GTPSA]]
+arch = "aarch64"
+git-tree-sha1 = "3f277513b3777609520f8bc4e947599f7e52ea9b"
+os = "freebsd"
+
+    [[GTPSA.download]]
+    sha256 = "aec4530fb0071c14823b0ea3840baf226008cd31d28d26377d57848fb0ae5e79"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.aarch64-unknown-freebsd.tar.gz"
 [[GTPSA]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "1ba6d2f1ec84c54c3e0ffe74dc40caff55a52d77"
+git-tree-sha1 = "ebe97d393d89ca730de86a3b471eebf27c9808a2"
 libc = "glibc"
 os = "linux"
 
     [[GTPSA.download]]
-    sha256 = "c673fedbfab496beced436a89b2a5c9260409d2452ca263a9c1d98d1575a205c"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "aa8b13666e11aed34fbb3005729ec862abf6e449cf16185e7bd022b452e9f6e4"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.armv6l-linux-gnueabihf.tar.gz"
 [[GTPSA]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "6406f9e251726ccdac0b7805c04f9de4199ef0b4"
+git-tree-sha1 = "32c78f449bcba72118dbbfb990c304893c15fce9"
 libc = "musl"
 os = "linux"
 
     [[GTPSA.download]]
-    sha256 = "a3d83dffc892e324b6368e143324a5e2210448b9ebcf1e3173d5f142fc6ea9b8"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "dbe647dec8856fa903f84c1ea2366347373b46fd3481713969b0c381f3102152"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.armv6l-linux-musleabihf.tar.gz"
 [[GTPSA]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "cf49466f62de0f8fb53004c1fbcdbfb6dedc0d18"
+git-tree-sha1 = "56aaea0d20239a86dcbbfa6a7f2e347df02c844d"
 libc = "glibc"
 os = "linux"
 
     [[GTPSA.download]]
-    sha256 = "5b1bbd3f16a7f23693004dcf597ac246a947e9ae26a56ea4dd698c64d7a1cc23"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "fe67bf0626a284eadbf1b6f3f196a6080d68c30faf3ed95a356b2fd405b1f585"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.armv7l-linux-gnueabihf.tar.gz"
 [[GTPSA]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "a4239a033cdc2c12b25192c8ff898d54247c9357"
+git-tree-sha1 = "5f6c02867e4811f57dbf06eec3c571dcea917354"
 libc = "musl"
 os = "linux"
 
     [[GTPSA.download]]
-    sha256 = "c0adb57ffcb3fc6375ccaf6dbcb700f839645f5423378eba8e28a4d47b558f91"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "365944ea10357bbcca94cbd71e5286728c4cb9d273ea0a68226a6bddb65b6432"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.armv7l-linux-musleabihf.tar.gz"
 [[GTPSA]]
 arch = "i686"
-git-tree-sha1 = "f1fa8b31cd9244d7a0848c90f1c4f8223e02ffbd"
+git-tree-sha1 = "5328fdca95da3ca2c1c42c08e1eeedf67d98fb62"
 libc = "glibc"
 os = "linux"
 
     [[GTPSA.download]]
-    sha256 = "c63900b2bd2de47cd66ce297942d95618b8cdef4bb96f143223982c06ef4d4fd"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.i686-linux-gnu.tar.gz"
+    sha256 = "48dc1df0275878c7b5255bfbdb895594546bdaa37331d184dbdee20c66f94508"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.i686-linux-gnu.tar.gz"
 [[GTPSA]]
 arch = "i686"
-git-tree-sha1 = "0e3b47a0f47eb653ca19a3ca70964a2800ebc176"
+git-tree-sha1 = "51b21ddee9d221208696e398e94343ceae2f7fb0"
 libc = "musl"
 os = "linux"
 
     [[GTPSA.download]]
-    sha256 = "6e7d7140abd93b22a00fba84b30c8767fc115f8f04e67250dfe7a5c03e782680"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.i686-linux-musl.tar.gz"
+    sha256 = "618c87f8f38eb0195393141a63ed740d5a5c02cf40b01841c96f075e0fb5338b"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.i686-linux-musl.tar.gz"
 [[GTPSA]]
 arch = "i686"
-git-tree-sha1 = "944dd9be97cc54e350edebf535670b83228a22dc"
+git-tree-sha1 = "fa712f219d6f654d3287151a3f7e1d9ff6594979"
 os = "windows"
 
     [[GTPSA.download]]
-    sha256 = "ce26e140ac9e7a14de37e3cd2f51da3032531b67d0de1e22b5265f39c4f4494c"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.i686-w64-mingw32.tar.gz"
+    sha256 = "5696bc94f78011637724bb2da82cd215c98bed553e447b882b6e79c044ee59b0"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.i686-w64-mingw32.tar.gz"
 [[GTPSA]]
 arch = "powerpc64le"
-git-tree-sha1 = "6ce6e27620b1f9afb64eb24c874636dfe49b7e84"
+git-tree-sha1 = "d07fdc50f319bc898e2d2ba4f07f0783b9952d88"
 libc = "glibc"
 os = "linux"
 
     [[GTPSA.download]]
-    sha256 = "bfc76d212f454002866583acf239c775941f3ee873f45c8dd3ff7dbcb4409fe3"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "a55126d0e99720421691143dce7ed3cef57214d1141ae96d7db4a8f9d9327447"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.powerpc64le-linux-gnu.tar.gz"
 [[GTPSA]]
 arch = "riscv64"
-git-tree-sha1 = "62280d99b3ca158ac3b2b756986049889e020b1c"
+git-tree-sha1 = "e5e0a126315ddcb60fdaa7dc8cc7cb809a20b39b"
 libc = "glibc"
 os = "linux"
 
     [[GTPSA.download]]
-    sha256 = "702f43a31fe8cfd5cace4812c1e8520a2ecda8b52e7a93e8be936b5d151e1f3a"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.riscv64-linux-gnu.tar.gz"
+    sha256 = "2664e2f49c65a3fcd2dd93ff16b524b5689382642127abf1faf50d532d640df3"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.riscv64-linux-gnu.tar.gz"
 [[GTPSA]]
 arch = "x86_64"
-git-tree-sha1 = "ec3f22bf81f3076e1e1e3edef1b9659355000bf2"
+git-tree-sha1 = "b6c172b07c8cb2022bc3d118a6d5ea9f49c6b26f"
 os = "macos"
 
     [[GTPSA.download]]
-    sha256 = "2180489d6381d6c26c2f1a2b8a6daf4814122df4453c961e3dfbf248811b4980"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.x86_64-apple-darwin.tar.gz"
+    sha256 = "fbf55d418c2d0b70dc0d8aacb200254d8d82540e49f3fb05cc5049664ad64800"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.x86_64-apple-darwin.tar.gz"
 [[GTPSA]]
 arch = "x86_64"
-git-tree-sha1 = "662ce3fe6044c8962bdaff8ae2001536fa3e2026"
+git-tree-sha1 = "0ddf5c0877e2e4dca0f46b3e0d6b6c9e2b9c82d1"
 libc = "glibc"
 os = "linux"
 
     [[GTPSA.download]]
-    sha256 = "2a55be8753cfe2ffed44fb29e096167a27a2e60848e480541387be27da8ceb79"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "d046e1805cf1416923d87f5c58a88f7535fff71fc24925b9e6afd9bd2d3c5e96"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.x86_64-linux-gnu.tar.gz"
 [[GTPSA]]
 arch = "x86_64"
-git-tree-sha1 = "d02f8b587f810358c3aec20c5461cdee89b1277b"
+git-tree-sha1 = "15cbee47d551098c6b18260714c5c8bcf27ce4ed"
 libc = "musl"
 os = "linux"
 
     [[GTPSA.download]]
-    sha256 = "89824374de3864b4d0f20ee7c544967b2d56634c204b556b1a39b75a770abca8"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.x86_64-linux-musl.tar.gz"
+    sha256 = "26930abd86482e53d5eee774922ab88daea6272c6b67e180251d8a01ea41da15"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.x86_64-linux-musl.tar.gz"
 [[GTPSA]]
 arch = "x86_64"
-git-tree-sha1 = "64dbcd7faa55df633ed3c9dfd563b81494360e54"
+git-tree-sha1 = "3e18276ff7e9d538555f01d93b93edac340e1b21"
+os = "freebsd"
+
+    [[GTPSA.download]]
+    sha256 = "5bd44d6618f51ef241c31356ab75ab256668153510bf7f15605f090edcc99986"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.x86_64-unknown-freebsd.tar.gz"
+[[GTPSA]]
+arch = "x86_64"
+git-tree-sha1 = "214839e163ba0b83ea422a83d6ebe7c34ee7083a"
 os = "windows"
 
     [[GTPSA.download]]
-    sha256 = "9ff87f1da0907fa7925c9538f6565b05b8f3f4cb7928800c2e54773d7b12cfc2"
-    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v1.7.1+0/GTPSA.v1.7.1.x86_64-w64-mingw32.tar.gz"
+    sha256 = "29ab1e089fac45b22948cf718403259a9f014e4aa68e6824f51788f52f596264"
+    url = "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.x86_64-w64-mingw32.tar.gz"
